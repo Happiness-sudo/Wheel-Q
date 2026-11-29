@@ -19,7 +19,7 @@ def generate_reference():
             secrets.choice(characters) for _ in range(6)
         )
 
-        if not Booking.query.filter_by(reference=code).first():
+        if not Booking.query.fil
             return code
 
 
