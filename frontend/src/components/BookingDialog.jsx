@@ -57,7 +57,7 @@ export default function BookingDialog({ car, start, end,  days, onClose, onBooke
       if (error.status === 409) {
         setServerError('Someone just reserved this car for those dates. Close this window and choose another car.');
       } else if (!error.status) {
-        setServerError('Couldn’t reach the server. Check your connection and try again.');
+        setServerError('Couldn’t reac the server. Check your connection and try again.');
       } else {
         setServerError(error.message);
       }

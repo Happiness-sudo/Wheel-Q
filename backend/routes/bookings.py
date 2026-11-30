@@ -1,4 +1,4 @@
-import secrets
+﻿import secrets
 import string
 from datetime import datetime
 
@@ -19,7 +19,7 @@ def generate_reference():
             secrets.choice(characters) for _ in range(6)
         )
 
-        if not Booking.query.fil
+        if not Booking.query.filter_by(reference=code).first():
             return code
 
 
